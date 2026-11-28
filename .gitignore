@@ -1,0 +1,6 @@
+singleton
+*.o
+*.exe
+.DS_Store
+.vscode/
+.idea/
