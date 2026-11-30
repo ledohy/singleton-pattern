@@ -6,8 +6,6 @@ Singleton::Singleton() : count(0) {
 }
 
 Singleton& Singleton::getInstance() {
-    // 함수 안의 static 지역 변수: 처음 호출될 때 딱 한 번만 생성되고,
-    // 프로그램이 끝날 때까지 같은 객체가 유지된다.
     static Singleton instance;
     return instance;
 }

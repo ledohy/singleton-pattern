@@ -21,9 +21,5 @@ int main() {
     std::cout << "변경 후 first.getCount()  : " << first.getCount() << std::endl;
     std::cout << "변경 후 second.getCount() : " << second.getCount() << std::endl;
 
-    // 아래 코드들은 컴파일 에러가 발생한다.
-    // Singleton s;                                  // 생성자가 private
-    // Singleton copy = Singleton::getInstance();    // 복사 생성자 delete
-
     return 0;
 }
